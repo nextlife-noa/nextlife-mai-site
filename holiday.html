@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mai Holiday</title>
+<meta property="og:site_name" content="Mai">
+<link rel="icon" type="image/svg+xml" href="mai-logo.svg">
+<link rel="canonical" href="https://nextlife-mai.com/holiday">
+<style>
+  body{margin:0;background:#fff;color:#a22041;font-family:sans-serif}
+  main{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:32px 5vw;box-sizing:border-box}
+  .logo{width:60px;height:auto;margin-bottom:24px;align-self:flex-start;display:block}
+  /* 季節の入口: 舞の季節写真がまだ無いため、春・夏・秋・冬とも写真ができるまで隠す。写真ができたらコメントを外し、ページがある季節はリンクにする。 */
+  .seasons{display:grid;grid-template-columns:1fr;gap:16px;width:min(420px,100%);margin-top:24px;box-sizing:border-box}
+  .season{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:160px;padding:24px 8px;box-sizing:border-box;border:1px solid #a22041;color:#a22041;text-align:center;text-decoration:none;opacity:.45}
+  a.season{opacity:1;transition:opacity .3s}
+  a.season:hover{opacity:.75}
+  .season{font-size:32px;line-height:1.2}
+  .season small{font-size:14px;letter-spacing:.08em}
+  .holiday-note{margin:24px 0 0;font-size:15px;line-height:1.9;text-align:center}
+
+  .text-banners{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 32px;width:min(760px,90vw);margin:32px auto 0;text-align:center;box-sizing:border-box}
+  .css-banner{background:#fff;color:#a22041;border:none;padding:8px;font-size:clamp(14px,2vw,16px);font-weight:400;letter-spacing:.08em;text-decoration:none;display:block;opacity:1;transition:.3s}
+  .css-banner:hover{opacity:1}
+  .css-banner:focus-visible{outline:2px solid #a22041;outline-offset:2px}
+  @media (max-width:600px){
+    .text-banners{gap:12px 20px;width:100%}
+    .css-banner{padding:8px 4px;white-space:nowrap}
+  }
+
+  @media (max-width:600px){
+    .season{min-height:120px;padding:16px 8px}
+  }
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-52809W3C4T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-52809W3C4T');
+</script>
+</head>
+<body>
+<main>
+  <a href="index.html" aria-label="舞トップへ戻る" style="align-self:flex-start"><img class="logo" src="mai-logo.svg" alt="舞"></a>
+  <div class="seasons" role="navigation" aria-label="季節の入口">
+    <!-- 舞の季節写真ができたら、このコメントを外して季節の入口を出す。
+    <span class="season" aria-disabled="true">春<small>Spring</small></span>
+    <span class="season" aria-disabled="true">夏<small>Summer</small></span>
+    <span class="season" aria-disabled="true">秋<small>Autumn</small></span>
+    <span class="season" aria-disabled="true">冬<small>Winter</small></span>
+    -->
+  </div>
+  <p class="holiday-note">舞の季節の写真は、まだ準備中です。</p>
+  <nav class="text-banners" aria-label="舞の案内">
+    <a class="css-banner" href="profile.html">Profile</a>
+    <a class="css-banner" href="work.html">Work</a>
+    <a class="css-banner" href="holiday.html">Holiday</a>
+  </nav>
+</main>
+</body>
+</html>
